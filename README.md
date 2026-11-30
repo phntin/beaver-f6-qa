@@ -6,3 +6,4 @@ Test repo for Beaver Ops Feature 6 QA. Safe to delete.
 - Put `fail` in `ci-mode.txt` to make CI fail.
 - UI check
 - UI check 2
+- Main line
