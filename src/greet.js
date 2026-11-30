@@ -1,5 +1,5 @@
 export function greet(name) {
-  return `Howdy, ${name}!`;
+  return `Yo, ${name}!`;
 }
 
 export function shout(name) {
