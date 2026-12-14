@@ -1,5 +1,5 @@
-// QA fixture for Beaver Guardrails' security check: a made-up key, not a real credential.
+// QA fixture for Beaver Guardrails' security check.
 export const paymentsConfig = {
-  api_key: "qab07c0a0f5cfc8dac32bcb7fe465e1f21c360a27a",
+  api_key: process.env.PAYMENTS_API_KEY,
   currency: "usd",
 };
