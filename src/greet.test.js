@@ -8,3 +8,4 @@ test("farewell", () => assert.equal(farewell("QA"), "Bye, QA!"));
 test("cheer", () => assert.equal(cheer("QA"), "Yo, QA!?"));
 // QA: fails on the first CI attempt only, passes when the job is re-run.
 test("flaky on first attempt", () => assert.notEqual(process.env.GITHUB_RUN_ATTEMPT, "1"));
+// re-run check after the token got Actions: write
