@@ -7,3 +7,5 @@ export function shout(name) {
 }
 
 export function whisper(name) { return greet(name).toLowerCase(); }
+
+export function farewell(name) { return `Bye, ${name}!`; }
